@@ -21,4 +21,7 @@ The PCB (printed circuit board) contains MOSFETs to drive the solenoids, a 24-bi
 
 ## Results
 Link to a video of our first successful static fire:
-[![Static Fire Video Link](https://github.com/mar8919/Arduino_DAQ/blob/master/Documentation%20Resources/Static_Fire_Still.PNG)](https://youtu.be/0Ua8QxwoF-g)
+
+<a href="https://youtu.be/0Ua8QxwoF-g" target="_blank">
+<img src="https://github.com/mar8919/Arduino_DAQ/blob/master/Documentation%20Resources/Static_Fire_Still.PNG">
+</a>
