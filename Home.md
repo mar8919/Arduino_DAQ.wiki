@@ -11,5 +11,7 @@ This Data Acquisition (DAQ) software was system written to both control and reco
 #### Enclosure
 ![Outside DAQ box](https://github.com/mar8919/Arduino_DAQ/blob/master/Documentation%20Resources/DAQ_Hardware_External.jpg)
 
+The enclosure is a plastic project box with holes drilled in the side two mount female connectors.  Two types of connectors were used: XT60 connectors for control (solenoids and an ignitor), and DIN connectors for sensors (pressure transducers and a load cell).
+
 #### Yun and Custom PCB Shield
 ![Inside DAQ box](https://github.com/mar8919/Arduino_DAQ/blob/master/Documentation%20Resources/DAQ_Hardware_Internal.jpg)
