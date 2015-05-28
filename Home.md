@@ -3,18 +3,19 @@ This Data Acquisition (DAQ) software was system written to both control and reco
 
 ## Software
 #### Arduino Sketch
+The Arduino sketch uses Arduino's bridge library written for the Yun.  The AVR microcontroller and the OpenWrt communicate using a REST API.
 
 #### HTML Webpage
-![DAQ webpage user interface](https://github.com/mar8919/Arduino_DAQ/blob/master/Documentation%20Resources/DAQ_Interface_Screenshot.png)
+![DAQ webpage user interface](https://github.com/mar8919/Arduino_DAQ/blob/master/Documentation%20Resources/DAQ_Interface_Screenshot.png?raw=true)
 
 ## Hardware
 #### Enclosure
-![Outside DAQ box](https://github.com/mar8919/Arduino_DAQ/blob/master/Documentation%20Resources/DAQ_Hardware_External.jpg)
+![Outside DAQ box](https://github.com/mar8919/Arduino_DAQ/blob/master/Documentation%20Resources/DAQ_Hardware_External.jpg?raw=true)
 
 The enclosure is a plastic project box with holes drilled in the side two mount female connectors.  Two types of connectors were used: XT60 connectors for control (solenoids and an ignitor), and DIN connectors for sensors (pressure transducers and a load cell).
 
 #### Yun and Custom PCB Shield
-![Inside DAQ box](https://github.com/mar8919/Arduino_DAQ/blob/master/Documentation%20Resources/DAQ_Hardware_Internal.jpg)
+![Inside DAQ box](https://github.com/mar8919/Arduino_DAQ/blob/master/Documentation%20Resources/DAQ_Hardware_Internal.jpg?raw=true)
 
 The PCB (printed circuit board) contains MOSFETs to drive the solenoids, a 24-bit ADC to read thrust data from the load cell, and an igniter circuit that allows arming and testing.
 
@@ -23,5 +24,5 @@ The PCB (printed circuit board) contains MOSFETs to drive the solenoids, a 24-bi
 Link to a video of our first successful static fire:
 
 <a href="https://youtu.be/0Ua8QxwoF-g" target="_blank">
-<img src="https://github.com/mar8919/Arduino_DAQ/blob/master/Documentation%20Resources/Static_Fire_Still.PNG">
+<img src="https://github.com/mar8919/Arduino_DAQ/blob/master/Documentation%20Resources/Static_Fire_Still.PNG?raw=true">
 </a>
