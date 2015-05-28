@@ -17,3 +17,8 @@ The enclosure is a plastic project box with holes drilled in the side two mount 
 ![Inside DAQ box](https://github.com/mar8919/Arduino_DAQ/blob/master/Documentation%20Resources/DAQ_Hardware_Internal.jpg)
 
 The PCB (printed circuit board) contains MOSFETs to drive the solenoids, a 24-bit ADC to read thrust data from the load cell, and an igniter circuit that allows arming and testing.
+
+
+## Results
+Link to a video of our first successful static fire:
+[![Static Fire Video Link](https://github.com/mar8919/Arduino_DAQ/blob/master/Documentation%20Resources/Static_Fire_Still.PNG)](https://youtu.be/0Ua8QxwoF-g)
