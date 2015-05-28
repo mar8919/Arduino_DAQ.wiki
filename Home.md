@@ -1,5 +1,5 @@
 # Arduino DAQ Wiki
-This Data Acquisition (DAQ) software was system written to both control and record data for a bi-propellant liquid rocket engine that uses kerosene and nitrous oxide. The software in this repository is written for an [Arduino Yun](#Yun).  It really contains two seperate pieces of software: an [Arduino sketch](#Arduino Sketch) run on the AVR microcontroller and an HTML page run on the OpenWrt Linux server.
+This Data Acquisition (DAQ) software was system written to both control and record data for a bi-propellant liquid rocket engine that uses kerosene and nitrous oxide. The software in this repository is written for an [Arduino Yun](#yun).  It really contains two seperate pieces of software: an [Arduino sketch](#arduino-sketch) run on the AVR microcontroller and an HTML page run on the OpenWrt Linux server.
 
 ## Software
 ### Arduino Sketch
