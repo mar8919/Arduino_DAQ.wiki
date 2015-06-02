@@ -1,7 +1,7 @@
-# Progressive Learning Platform #
+# Arduino DAQ #
 
-### Using PLP ###
+### Using the DAQ ###
 
-> [Main Page](Home.md)
+> [Setup Information](Home.md)
 
 > [Static Fire Video](https://youtu.be/0Ua8QxwoF-g)
